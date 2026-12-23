@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رمز التحقق | مرصاد</title>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/auth.css">
+</head>
+<body><main>
+<header><div class="send"><span>✉</span></div><h1>الرمز بالطريق</h1><p>أرسلنا 6 أرقام إلى <bdi id="mail">بريدك</bdi></p></header>
+<form id="f">
+<input id="code" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" dir="ltr" aria-label="رمز التحقق" placeholder="••••••" required autofocus>
+<p>ينتهي خلال <b id="time">5:00</b></p>
+<button>تأكيد الدخول</button>
+<button type="button" id="again" class="link">إعادة إرسال الرمز</button>
+<p id="msg" role="alert"></p>
+</form>
+</main><script src="/js/verify.js"></script></body>
+</html>

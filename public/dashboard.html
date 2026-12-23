@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة الفحص | مرصاد</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">مرصاد</div>
+  <div class="session-info">
+    <span id="usernameLabel"></span>
+    <button class="btn-ghost" id="logoutBtn">تسجيل الخروج</button>
+  </div>
+</div>
+
+<div class="console-wrap">
+
+  <div class="command-bar">
+    <span class="prompt">›</span>
+    <input type="text" id="hostInput" placeholder="example.com أو 8.8.8.8" autocomplete="off">
+    <button id="checkBtn">فحص</button>
+  </div>
+  <div class="status-line" id="statusLine"></div>
+
+  <div class="results" id="results">
+    <div class="result-host" id="resultHost"></div>
+    <div class="result-time" id="resultTime"></div>
+
+    <div class="panel-grid">
+
+      <div class="panel" id="pingPanel">
+        <h3>الاتصال (Ping)</h3>
+        <div class="ping-stats" id="pingStats"></div>
+      </div>
+
+      <div class="panel ssl-panel" id="sslPanel">
+        <h3>شهادة SSL</h3>
+        <div id="sslBody"></div>
+      </div>
+
+      <div class="panel" id="dnsPanel">
+        <h3>سجلات DNS</h3>
+        <table class="dns-table" id="dnsTable"></table>
+      </div>
+
+      <div class="panel" id="httpPanel">
+        <h3>رؤوس HTTP</h3>
+        <div id="httpStatusWrap"></div>
+        <div class="http-block" id="httpBlock"></div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

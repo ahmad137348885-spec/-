@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تسجيل الدخول | مرصاد</title>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/auth.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" defer></script>
+</head>
+<body><main>
+<header><div class="radar"></div><h1>مرصاد</h1><p>راقب هوستاتك وافحصها من مكان واحد</p></header>
+<form id="f">
+<label>اسم المستخدم<input id="u" autocomplete="username" maxlength="64" required></label>
+<label>كلمة المرور<input id="p" type="password" autocomplete="current-password" maxlength="72" required></label>
+<input id="w" class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div id="ts"></div>
+<button>أرسل رمز التحقق</button>
+<p id="msg" role="alert"></p>
+</form>
+</main><script src="/js/login.js" defer></script></body>
+</html>
